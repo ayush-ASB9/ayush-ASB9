@@ -2,13 +2,13 @@
 
 <div align="center">
 
-<a href="https://ayush-asb9.github.io">
+<a href="https://ayushasb9.vip">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=poking+holes+in+ideas+(including+mine);17.+commerce+kid.+builds+with+AI;still+figuring+things+out;currently+avoiding+college+applications" alt="typing intro" />
 </a>
 
 <br />
 
-<a href="https://ayush-asb9.github.io"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="portfolio" /></a>
+<a href="https://ayushasb9.vip"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="portfolio" /></a>
 <a href="https://ayush.cooking"><img src="https://img.shields.io/badge/my%20story-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="my story" /></a>
 <a href="https://www.linkedin.com/in/ayushasb9"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
 <a href="https://x.com/HLV_Ayush"><img src="https://img.shields.io/badge/@HLV__Ayush-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X" /></a>
@@ -25,7 +25,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://ayush-asb9.github.io">ayush-asb9.github.io</a></h4>
+      <h4><a href="https://ayushasb9.vip">ayushasb9.vip</a></h4>
       <p><code>ASB9.SYS // 09 // ONLINE</code></p>
       <p>The portfolio. What I've done, how my brain works, the graveyard, and a theme selector nobody asked for.</p>
     </td>

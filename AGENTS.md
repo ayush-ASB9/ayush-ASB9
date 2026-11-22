@@ -12,5 +12,5 @@
 ## README constraints
 
 - Keep the terminal aesthetic, humour, career diff and graveyard. Present Ayush as a Commerce student experimenting with AI, not a professional engineer or startup expert.
-- Preserve existing public repository, live-project, portfolio and social URLs, including both `https://ayush-asb9.github.io` and `https://ayush.cooking`.
+- Preserve existing public repository, live-project, portfolio and social URLs, including both `https://ayushasb9.vip` and `https://ayush.cooking`.
 - Describe public projects in short, plain English without invented achievements or capabilities. Keep private projects and stealth hints out of the profile.
