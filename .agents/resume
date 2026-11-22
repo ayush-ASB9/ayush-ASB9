@@ -1,0 +1,5 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# Amp supplies GitHub authentication after activation; this repo has no services.
+printf '%s\n' 'Resume ready: no repository-specific authentication or services to restore.'

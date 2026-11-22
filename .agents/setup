@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+# This README-only repository uses tools already included in Amp's orb image.
+for tool in git gh agent-browser; do
+  if ! command -v "$tool" >/dev/null; then
+    printf 'Missing orb image tool: %s\n' "$tool" >&2
+    exit 1
+  fi
+done
+
+printf '%s\n' 'Setup ready: Git and README preview tools available; no dependencies to install.'
