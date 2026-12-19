@@ -2,30 +2,30 @@
 
 <div align="center">
 
-<a href="https://ayushasb9.vip">
+<a href="https://www.ayushasb9.vip">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2600&pause=900&color=58A6FF&center=true&vCenter=true&width=640&lines=poking+holes+in+ideas+(including+mine);17.+commerce+kid.+builds+with+AI;still+figuring+things+out;currently+avoiding+college+applications" alt="typing intro" />
 </a>
 
 <br />
 
-<a href="https://ayushasb9.vip"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="portfolio" /></a>
+<a href="https://www.ayushasb9.vip"><img src="https://img.shields.io/badge/portfolio-0d1117?style=for-the-badge&logo=github&logoColor=58a6ff" alt="portfolio" /></a>
 <a href="https://ayush.cooking"><img src="https://img.shields.io/badge/my%20story-0d1117?style=for-the-badge&logo=googlechrome&logoColor=58a6ff" alt="my story" /></a>
 <a href="https://www.linkedin.com/in/ayushasb9"><img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" /></a>
-<a href="https://x.com/HLV_Ayush"><img src="https://img.shields.io/badge/@HLV__Ayush-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X" /></a>
+<a href="https://x.com/Ayushasb9"><img src="https://img.shields.io/badge/@Ayushasb9-0d1117?style=for-the-badge&logo=x&logoColor=58a6ff" alt="X" /></a>
 <a href="https://asb9insights.substack.com"><img src="https://img.shields.io/badge/Substack-0d1117?style=for-the-badge&logo=substack&logoColor=58a6ff" alt="Substack" /></a>
 <a href="mailto:ayushsinghbhuranda@gmail.com"><img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=58a6ff" alt="Email" /></a>
 
 </div>
 
 > [!WARNING]
-> This human is a 12th-grade commerce student. Side effects include over-thinking, unsolicited startup critique, and unfinished projects.
+> Building in public, mostly with AI. Side effects include over-thinking, unsolicited startup critique, and unfinished projects.
 
 ### 🌐 Two portfolios, because one wasn't enough
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h4><a href="https://ayushasb9.vip">ayushasb9.vip</a></h4>
+      <h4><a href="https://www.ayushasb9.vip">ayushasb9.vip</a></h4>
       <p><code>ASB9.SYS // 09 // ONLINE</code></p>
       <p>The portfolio. What I've done, how my brain works, the graveyard, and a theme selector nobody asked for.</p>
     </td>
@@ -41,11 +41,11 @@
 
 ```ts
 const ayush = {
-  age:       17,
-  location:  "India",
-  studying:  "12th-grade commerce",
+  name:      "Ayush Singh",
+  alias:     "ASB9",
   interests: ["startups", "finance", "psychology", "research"],
-  building:  "small experiments, mostly with AI",
+  building:  ["ASB9 Insights", "ASB9 Club", "small experiments, mostly with AI"],
+  writing:   "the long version lives at ayush.cooking",
   brain:     "404 — still figuring things out",
 };
 ```
@@ -112,6 +112,31 @@ Some experiments, some usable things. A live link doesn't mean they're finished.
   </tr>
 </table>
 
+### 👀 where the rest of it lives
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://asb9insights.substack.com">ASB9 Insights</a></h4>
+      <p>Decks and writing on the machinery underneath anime, sports, entertainment and business.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.asb9.club">ASB9 Club</a></h4>
+      <p>A free, four-week online cohort for nine builders aged 14–20.</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.ayushasb9.vip/graveyard.html">idea graveyard</a></h4>
+      <p>15+ startup ideas, killed on purpose.</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://www.ayushasb9.vip">ayushasb9.vip</a></h4>
+      <p>The projects hub: everything I've built, killed or am still cooking.</p>
+    </td>
+  </tr>
+</table>
+
 <details>
 <summary><b>🪦 The graveyard</b> <i>(things that died so the others could live)</i></summary>
 <br />
@@ -126,7 +151,7 @@ Some experiments, some usable things. A live link doesn't mean they're finished.
 
 <div align="center">
 
-if you're figuring things out too, [let's talk](https://x.com/HLV_Ayush).
+if you're figuring things out too, [let's talk](https://x.com/Ayushasb9).
 
 <img src="https://komarev.com/ghpvc/?username=ayush-ASB9&style=flat-square&color=1f6feb&label=people+who+scrolled+this+far" alt="profile views" />
 
